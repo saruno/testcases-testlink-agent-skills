@@ -1,0 +1,4 @@
+# Requirements for test-case-generator-skills
+# Install: pip install -r requirements.txt
+
+openpyxl>=3.1.0
